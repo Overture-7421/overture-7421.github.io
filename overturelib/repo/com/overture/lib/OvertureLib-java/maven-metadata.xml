@@ -3,11 +3,11 @@
   <groupId>com.overture.lib</groupId>
   <artifactId>OvertureLib-java</artifactId>
   <versioning>
-    <latest>2027.0.0-alpha-2</latest>
-    <release>2027.0.0-alpha-2</release>
+    <latest>2026.5.0-2027backport</latest>
+    <release>2026.5.0-2027backport</release>
     <versions>
-      <version>2027.0.0-alpha-2</version>
+      <version>2026.5.0-2027backport</version>
     </versions>
-    <lastUpdated>20261202122005</lastUpdated>
+    <lastUpdated>20261202132822</lastUpdated>
   </versioning>
 </metadata>
