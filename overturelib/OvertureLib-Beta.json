@@ -1,7 +1,7 @@
 {
     "fileName": "OvertureLib-Beta.json",
     "name": "OvertureLib",
-    "version": "2027.0.0-alpha-1",
+    "version": "2027.0.0-alpha-2",
     "wpilibYear": "2027_alpha7",
     "uuid": "f5b78b8e-1696-4920-b6a1-154fa9a48d06",
     "mavenUrls": [
@@ -13,7 +13,7 @@
         {
             "groupId": "com.overture.lib",
             "artifactId": "OvertureLib-java",
-            "version": "2027.0.0-alpha-1"
+            "version": "2027.0.0-alpha-2"
         },
         {
             "groupId": "com.fasterxml.jackson.core",
